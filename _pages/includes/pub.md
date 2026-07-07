@@ -2,6 +2,11 @@
 <!-- # Publications  -->
 # 📝 Publications
 
+- ``arXiv 2026`` A Survey of LLM-Driven Penetration Testing: Taxonomy, Co-Evolution, and Open Challenges\\
+Z. He, J. Dong, **<u>Z. Li</u><sup>#</sup>**, T. Chen, G. Deng, F. Luo, J. Ji, Y. Cao, X. Luo\\\\
+arXiv, 2026.\\
+Full paper version ([Paper](https://arxiv.org/abs/2607.02605))
+
 - ``USENIX SEC 2026`` The Perils of Flexibility: Uncovering Application-Layer Vulnerabilities in Cosmos SDK Customization Points\\
 P. Ma, N. He, Z. Cao, **<u>Z. Li</u>**, X. Luo \\
 USENIX Security Symposium, 2026.
