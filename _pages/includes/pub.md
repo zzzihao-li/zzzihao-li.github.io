@@ -3,7 +3,7 @@
 # 📝 Publications
 
 - ``arXiv 2026`` A Survey of LLM-Driven Penetration Testing: Taxonomy, Co-Evolution, and Open Challenges\\
-Z. He, J. Dong, **<u>Z. Li</u><sup>#</sup>**, T. Chen, G. Deng, F. Luo, J. Ji, Y. Cao, X. Luo\\\\
+Z. He, J. Dong, **<u>Z. Li</u><sup>#</sup>**, T. Chen, G. Deng, F. Luo, J. Ji, Y. Cao, X. Luo\\
 arXiv, 2026.\\
 Full paper version ([Paper](https://arxiv.org/abs/2607.02605))
 
