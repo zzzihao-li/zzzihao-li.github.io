@@ -1,12 +1,13 @@
 <!-- # Services -->
 # 💻 Services
-### Conference Program/Track Chair
+### Academic Conference Program/Track Chair
 - IEEE ICPADS 2026
 
-### Conference Program Committee Member
+### Academic Conference Program Committee Member
+- USENIX Security 2027
 - ACM CCS 2026
 
-### Journal Reviewer
+### Academic Journal Reviewer
 - IEEE Transactions on Software Engineering (TSE)
 - IEEE Transactions on Dependable and Secure Computing (TDSC)
 - IEEE Transactions on Networking (ToN)
