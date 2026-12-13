@@ -2,6 +2,10 @@
 <!-- # Publications  -->
 # 📝 Publications
 
+- ``NDSS 2027`` Denial of UTXO Asset: Making UTXOs Unspendable on Bitcoin-Forked Chains\\
+Z. He, Z. Xin, D. Zong, **<u>Z. Li</u><sup>#</sup>**, T. Chen, X. Luo \\
+The Network and Distributed System Security Symposium, 2027.
+
 - ``arXiv 2026`` A Survey of LLM-Driven Penetration Testing: Taxonomy, Co-Evolution, and Open Challenges\\
 Z. He, J. Dong, **<u>Z. Li</u><sup>#</sup>**, T. Chen, G. Deng, F. Luo, J. Ji, Y. Cao, X. Luo\\
 arXiv, 2026.\\
