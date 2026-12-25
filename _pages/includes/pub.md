@@ -32,6 +32,10 @@ IEEE Transactions on Services Computing, 2026.
 J. Chen, Y. Shen, J. Zhang, **<u>Z. Li</u>**, J. Grundy, Z. Shao, Y. Wang, J. Wang, T. Chen, Z. Zheng \\
 IEEE/ACM International Conference on Software Engineering, 2025.
 
+- ``ICICS 2026`` SSIB: A Security-Centric Benchmark and Multi-Agent Framework for Detecting Stablecoin-Specific Vulnerabilities \\
+J. He, Z. Liu, Z. Zhou, W. Luo, H. Song, Y. Liu, Z. Li, T. Chen, and J. Chen \\
+International Conference on Information and Communications Security, 2026
+
 - ``CCS 2025`` Denial of Sequencing Attacks in Ethereum Layer 2 Rollups \\
 **<u>Z. Li</u>**, Z. Sun, Z. He, J. Chu, H. Zhou, X. Luo, T. Chen, Y. Zhang \\
 ACM Conference on Computer and Communications Security, 2025.\\
