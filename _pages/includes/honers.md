@@ -1,4 +1,5 @@
 # 🎖 Honors and Awards
+- *2026* Distinguished Paper Award, awarded by International Conference on Information and Communications Security.
 - *2025* Doctoral Dissertation Incentive Program, awarded by China Institute of Communications (CIC).
 - *2025* COMP PhD Thesis Outstanding Award, awarded by The Hong Kong Polytechnic University.
 - *2025* Best Practical Paper Award, awarded by Springer Cybersecurity.
